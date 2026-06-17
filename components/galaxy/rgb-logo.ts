@@ -1,22 +1,4 @@
 export const rgbLogoSvgString = `<svg width="736" height="106" viewBox="0 0 736 106" fill="none" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<filter id="liquidGloss" x="-50%" y="-50%" width="200%" height="200%">
-<feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur"/>
-<feSpecularLighting in="blur" surfaceScale="4" specularConstant="0.8" specularExponent="20" lighting-color="#ffffff" result="spec">
-<fePointLight x="-5000" y="-10000" z="20000"/>
-</feSpecularLighting>
-<feComposite in="spec" in2="SourceAlpha" operator="in" result="spec"/>
-<feComposite in="SourceGraphic" in2="spec" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="litPaint"/>
-<feGaussianBlur in="litPaint" stdDeviation="0.5" result="glossBlur"/>
-<feBlend in="glossBlur" in2="SourceGraphic" mode="screen"/>
-</filter>
-<linearGradient id="glossGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-<stop offset="0%" stop-color="#ffffff" stop-opacity="0.4"/>
-<stop offset="50%" stop-color="#ffffff" stop-opacity="0.2"/>
-<stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
-</linearGradient>
-</defs>
-<g filter="url(#liquidGloss)">
 <path fill-rule="evenodd" clip-rule="evenodd" d="M69.8505 66.8651L88.4794 1.51556H107.107L88.4794 66.8651H69.8505Z" fill="#404040"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M32.594 103.17L51.2214 37.82H69.8503L51.2214 103.17H32.594Z" fill="#404040"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M219.145 1.88202C241.564 1.88202 252.845 18.806 252.845 35.73C252.845 52.654 241.564 69.4332 219.145 69.4332H196.288V103.136H181.146V1.88202H219.145ZM219.145 54.9672C231.765 54.9672 238 45.4202 238 35.8748C238 26.183 231.765 16.6375 219.145 16.6375H196.288V54.9672H219.145Z" fill="black"/>
@@ -28,9 +10,4 @@ export const rgbLogoSvgString = `<svg width="736" height="106" viewBox="0 0 736 
 <path fill-rule="evenodd" clip-rule="evenodd" d="M51.2214 1.51556H32.5941L0.78807 49.724C-0.26269 51.3194 -0.26269 53.3657 0.78807 54.9597L32.5941 103.17H51.2214L17.69 52.3418L51.2214 1.51556Z" fill="black"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M88.4794 1.51556H107.107L138.913 49.724C139.964 51.3194 139.964 53.3657 138.913 54.9597L107.107 103.17H88.4794L122.011 52.3418L88.4794 1.51556Z" fill="black"/>
 <path fill-rule="evenodd" clip-rule="evenodd" d="M69.8503 66.8651L51.2213 37.82H69.8503L88.4792 66.8651H69.8503Z" fill="black"/>
-</g>
-<!-- Liquid gloss overlay -->
-<ellipse cx="200" cy="30" rx="180" ry="50" fill="url(#glossGradient)" opacity="0.6"/>
-<ellipse cx="400" cy="25" rx="150" ry="40" fill="url(#glossGradient)" opacity="0.5"/>
-<ellipse cx="600" cy="35" rx="140" ry="45" fill="url(#glossGradient)" opacity="0.55"/>
 </svg>`;
